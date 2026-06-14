@@ -224,6 +224,77 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(requestGPSLocation, 1200);
 
   // ==========================================
+  // LIVE CLOCK, HINDU CALENDAR & UJJAIN MAHAKAL AARTI TIMINGS
+  // ==========================================
+  const liveClockEl = document.getElementById('live-clock');
+  const hinduCalEl = document.getElementById('hindu-calendar');
+  const mahakalAartiEl = document.getElementById('mahakal-aarti');
+
+  function updateAstroWidgets() {
+    const now = new Date();
+    
+    // 1. Live Clock (Indian Standard Time or user local time)
+    const options = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+    if (liveClockEl) {
+      liveClockEl.textContent = `Time: ${now.toLocaleTimeString('en-IN', options)}`;
+    }
+
+    // 2. Hindu Calendar calculation (approximate Vikram Samvat & Tithi estimation)
+    // Vikram Samvat is Gregorian Year + 57 years (approx)
+    const vikramSamvat = now.getFullYear() + 57;
+    // Hindu months estimation based on Gregorian months
+    const hinduMonths = ["Chaitra", "Vaisakha", "Jyaistha", "Asadha", "Sravana", "Bhadrapada", "Asvina", "Kartika", "Margasirsa", "Pausa", "Magha", "Phalguna"];
+    const monthIndex = (now.getMonth() + 9) % 12; // Chaitra starts around March/April
+    const hinduMonth = hinduMonths[monthIndex];
+    // Simple tithi cycle simulation (lunar cycle 1-30 based on date)
+    const day = now.getDate();
+    const tithiVal = (day % 15) === 0 ? 15 : (day % 15);
+    const paksha = day <= 15 ? "Shukla Paksha" : "Krishna Paksha";
+    
+    if (hinduCalEl) {
+      hinduCalEl.textContent = `Panchang: Vikram Samvat ${vikramSamvat} | ${hinduMonth} Tithi ${tithiVal} (${paksha})`;
+    }
+
+    // 3. Ujjain Mahakaleshwar Aarti Timings (Real-time highlight based on current time)
+    // - Bhasma Aarti: 04:00 AM - 06:00 AM
+    // - Morning Aarti: 07:00 AM - 07:30 AM
+    // - Bhog Aarti: 10:00 AM - 11:15 AM
+    // - Evening Sandhya Aarti: 07:00 PM - 07:45 PM
+    // - Shayan Aarti: 10:30 PM - 11:00 PM
+    const currentHour = now.getHours();
+    const currentMin = now.getMinutes();
+    const totalMins = currentHour * 60 + currentMin;
+
+    let nextAarti = "Next: Bhasma Aarti (04:00 AM)";
+    
+    if (totalMins >= 240 && totalMins <= 360) {
+      nextAarti = "LIVE NOW: Bhasma Aarti (04:00 AM - 06:00 AM)";
+    } else if (totalMins > 360 && totalMins <= 450) {
+      nextAarti = "LIVE NOW: Morning Aarti (07:00 AM - 07:30 AM)";
+    } else if (totalMins > 450 && totalMins <= 675) {
+      nextAarti = "LIVE NOW: Bhog Aarti (10:00 AM - 11:15 AM)";
+    } else if (totalMins > 675 && totalMins < 1140) {
+      nextAarti = "Next: Sandhya Aarti (07:00 PM)";
+    } else if (totalMins >= 1140 && totalMins <= 1185) {
+      nextAarti = "LIVE NOW: Sandhya Aarti (07:00 PM - 07:45 PM)";
+    } else if (totalMins > 1185 && totalMins < 1350) {
+      nextAarti = "Next: Shayan Aarti (10:30 PM)";
+    } else if (totalMins >= 1350 && totalMins <= 1380) {
+      nextAarti = "LIVE NOW: Shayan Aarti (10:30 PM - 11:00 PM)";
+    } else {
+      nextAarti = "Next: Bhasma Aarti (Tomorrow 04:00 AM)";
+    }
+
+    if (mahakalAartiEl) {
+      mahakalAartiEl.textContent = `Mahakal Ujjain: ${nextAarti}`;
+    }
+  }
+
+  // Run immediately and update every second
+  updateAstroWidgets();
+  setInterval(updateAstroWidgets, 1000);
+
+  // ==========================================
   // MOBILE MENU TOGGLE
   // ==========================================
   const menuToggle = document.querySelector('.mobile-menu-toggle');

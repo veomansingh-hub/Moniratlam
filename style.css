@@ -35,6 +35,7 @@ html {
 
 body {
   overflow-x: hidden;
+  padding-top: 110px; /* Offset combined height of status bar + navbar */
 }
 
 /* Scrollbar */
@@ -148,10 +149,47 @@ a {
   width: 100%;
 }
 
+/* Astro & Devotional Status Bar Styling */
+.astro-status-bar {
+  background: var(--bg-stone-accent);
+  color: var(--text-charcoal);
+  border-bottom: 1px solid var(--border-light);
+  padding: 6px 32px;
+  font-family: monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.astro-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.astro-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.astro-icon {
+  font-style: normal;
+}
+
 /* Header & Navbar */
 .navbar {
   position: fixed;
-  top: 0;
+  top: 29px; /* Offset for the astro status bar */
   left: 0;
   width: 100%;
   z-index: 1000;
