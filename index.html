@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Er. Moni | Minimalist Civil Engineering & Turnkey Construction, Ratlam</title>
+  <meta name="description" content="Er. Moni combines structural engineering physics with registered contracting in Ratlam, MP. Explore our minimalist architecture, turnkey homes, and government civil works.">
+  <meta name="keywords" content="Civil Engineer Ratlam, Construction Contractor Ratlam, Minimalist House Ratlam, PWD Contractor, Moni, Turnkey Construction, Vastu Architecture">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "Moni Engineering & Construction",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "102, Station Road",
+        "addressLocality": "Ratlam",
+        "addressRegion": "Madhya Pradesh",
+        "postalCode": "457001",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919577777917"
+    }
+  </script>
+</head>
+<body class="neutral-theme">
+
+  <!-- Premium Professional CAD Dot & Ring Cursor -->
+  <div id="cad-cursor" class="hidden-mobile">
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-coords"></div>
+  </div>
+
+  <!-- Minimal Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-symbol">▲</span>
+        <span class="logo-text">MONI <span class="thin">STUDIO</span></span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#about" class="nav-link">Philosophy</a>
+        <a href="#education-hub" class="nav-link">Knowledge</a>
+        <a href="#house-planner" class="nav-link">House Planners</a>
+        <a href="#estimator" class="nav-link">Free Tools</a>
+        <a href="#projects" class="nav-link">Showcase</a>
+        
+        <!-- Premium Controls -->
+        <div class="nav-controls">
+          <button id="theme-toggle" class="control-icon-btn" aria-label="Switch Theme">🌗</button>
+          <button id="sound-toggle" class="control-icon-btn" aria-label="Toggle Drafting Sounds">🔊</button>
+        </div>
+
+        <a href="#contact" class="btn btn-nav">Collaborate</a>
+      </nav>
+      
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Interactive Physics Canvas -->
+  <section class="hero-section">
+    <canvas id="structural-canvas"></canvas>
+    <div class="grid-lines"></div>
+    <div class="hero-content">
+      <div class="badge">PWD CLASS-A REGISTERED</div>
+      <h1 class="hero-title">
+        Where physics meets<br>
+        <span class="serif-text">architectural form.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Er. Moni merges rigorous civil engineering calculations with minimalist contracting execution. Crafting sustainable, structurally resilient spaces in Ratlam, MP.
+      </p>
+      <div class="hero-actions">
+        <a href="#physics-showcase" class="btn btn-primary">Interact with Structure</a>
+        <a href="#house-planner" class="btn btn-secondary">Interactive G+2 Blueprints</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Philosophy Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="grid-two-col">
+        <div class="sticky-header">
+          <span class="pre-title">01 / Philosophy</span>
+          <h2>Calculated Integrity</h2>
+        </div>
+        <div class="philosophy-text">
+          <p class="large-para">
+            Every line drawn has a force associated with it. In Ratlam's complex clay soils, visual design is meaningless without engineering physics.
+          </p>
+          <p>
+            We specialize in soil load distribution, structural steel optimization, and high-performance masonry. As registered Class-A PWD contractors, we bypass traditional trial-and-error building to construct permanent, Vastu-aligned residential bungalows and municipal systems.
+          </p>
+          
+          <div class="manifesto-list">
+            <div class="manifesto-item">
+              <span class="num">01</span>
+              <div>
+                <strong>Soil Adaptive Foundations</strong>
+                <p>Custom pile and structural footing designs engineered specifically for Ratlam's black cotton soils.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="num">02</span>
+              <div>
+                <strong>Concrete Integrity (IS 456)</strong>
+                <p>Continuous laboratory cube-testing and design mixes tailored to structural requirements, ensuring lifelong durability.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="num">03</span>
+              <div>
+                <strong>In-house Approvals</strong>
+                <p>Direct drafting, structural design checks, and fast approvals from the Ratlam Municipal Corporation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Physics Demo Section -->
+  <section id="physics-showcase" class="physics-section">
+    <div class="container">
+      <div class="grid-two-col">
+        <div class="physics-info">
+          <span class="pre-title">02 / Interactive Blueprint</span>
+          <h2>Load Distribution Physics</h2>
+          <p>
+            Drag the nodes in the architectural grid model to see how beams and columns transfer loads. The lines change tension color based on stretching forces, demonstrating real-time spring and gravity mechanics.
+          </p>
+          <div class="physics-legend">
+            <span class="legend-item"><span class="color-dot tension"></span> Tension Force</span>
+            <span class="legend-item"><span class="color-dot compression"></span> Compression Force</span>
+          </div>
+        </div>
+        <div class="canvas-interactive-wrapper">
+          <canvas id="interactive-grid-canvas"></canvas>
+          <div class="canvas-tip">Drag any joint to stress the structural system</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Hub (Tabs for Knowledge) -->
+  <section id="education-hub" class="education-section">
+    <div class="container">
+      <div class="section-header-minimal">
+        <span class="pre-title">03 / Education Portal</span>
+        <h2>What to Know Before You Build in MP</h2>
+        <p>Expert engineering blueprints, regulatory hurdles, and structural rules to avoid expensive builder mistakes.</p>
+      </div>
+
+      <div class="edu-tabs-wrapper">
+        <div class="edu-tab-buttons">
+          <button class="edu-tab-btn active" data-tab="edu-residential">Residential Homes</button>
+          <button class="edu-tab-btn" data-tab="edu-commercial">Commercial Complexes</button>
+          <button class="edu-tab-btn" data-tab="edu-infrastructure">Roads & Public Works</button>
+        </div>
+
+        <div class="edu-tab-content active" id="edu-residential">
+          <div class="edu-grid">
+            <div class="edu-block do">
+              <h4>What to Know & Do</h4>
+              <ul>
+                <li><strong>Soil Testing:</strong> Always perform a core soil test. Ratlam's black cotton clay swells during monsoons, requiring under-reamed pile footings.</li>
+                <li><strong>IS Codes Verification:</strong> Insist on reinforcement matching IS 1786 (Fe 500D or Fe 550D structural steel rebars).</li>
+                <li><strong>Vastu Corner Placement:</strong> Ensure heavy structural columns are placed in South-West corners, keeping North-East light and open.</li>
+              </ul>
+            </div>
+            <div class="edu-block dont">
+              <h4>What to Avoid</h4>
+              <ul>
+                <li><strong>Avoid Wet Foundations:</strong> Never fill the plinth with loose soil without sand compaction and anti-termite chemical layouts.</li>
+                <li><strong>Avoid outsourcing structural drawings:</strong> Hiring a contractor who bypasses licensed engineering diagrams leads to overloaded pillars.</li>
+                <li><strong>Avoid generic cement mixes:</strong> Do not let local masons mix concrete by standard shovel count. Demand weigh-batching.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-tab-content" id="edu-commercial">
+          <div class="edu-grid">
+            <div class="edu-block do">
+              <h4>What to Know & Do</h4>
+              <ul>
+                <li><strong>Ratlam FSI Limits:</strong> Verify the local Floor Space Index (FSI) & parking space rules of the Ratlam Municipal Corporation before drafting commercial spans.</li>
+                <li><strong>Expansion Joints:</strong> Commercial structures exceeding 45m length must integrate custom expansion joints to manage thermal stresses.</li>
+                <li><strong>Post-Tensioned Slabs:</strong> Opt for column-free interior floor plates to increase commercial leasing rates and flexibility.</li>
+              </ul>
+            </div>
+            <div class="edu-block dont">
+              <h4>What to Avoid</h4>
+              <ul>
+                <li><strong>Avoid compromising fire exits:</strong> Do not build structural columns blocking emergency fire stairs to bypass municipal maps.</li>
+                <li><strong>Avoid overloading:</strong> Do not convert residential concrete columns to commercial load-bearing spaces without structural carbon-wrapping checks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-tab-content" id="edu-infrastructure">
+          <div class="edu-grid">
+            <div class="edu-block do">
+              <h4>What to Know & Do</h4>
+              <ul>
+                <li><strong>Camber Slope Design:</strong> Road infrastructure in Madhya Pradesh must support a 2.5% cross-slope (camber) to allow rapid monsoon drainage and prevent asphalt stripping.</li>
+                <li><strong>Subgrade Soil Compaction:</strong> Ensure the subgrade earth is rolled to 98% Proctor density to support heavy multi-axle MP state cargo transit.</li>
+              </ul>
+            </div>
+            <div class="edu-block dont">
+              <h4>What to Avoid</h4>
+              <ul>
+                <li><strong>Avoid Asphalt Paving during Rains:</strong> Asphalt laying when temperature drops below 15°C or during rains results in instant road raveling.</li>
+                <li><strong>Avoid bypassing expansion gaps in bridges:</strong> Bridges must utilize elastomer pads to absorb seasonal contraction stresses.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive G+2 House Planners Section -->
+  <section id="house-planner" class="temple-planner-section">
+    <div class="container">
+      <div class="section-header-minimal">
+        <span class="pre-title">04 / Interactive Blueprints</span>
+        <h2>G+2 House Blueprint Section Planners</h2>
+        <p>Analyze structural cross-sections for 3 popular local plot profiles. Toggle vertical airflow drafts, ambient spotlights, and structural frame codes live.</p>
+      </div>
+
+      <!-- Controls Panel -->
+      <div class="temple-controls">
+        <button id="toggle-airflow" class="control-btn">💨 Toggle Air Flow</button>
+        <button id="toggle-light" class="control-btn">💡 Toggle Lights</button>
+        <button id="toggle-structure" class="control-btn">📐 Toggle Structural Grid</button>
+      </div>
+
+      <div class="temple-showcase-grid">
+        
+        <!-- House 1: 20x50 Row House -->
+        <div class="temple-card glass-panel" id="house-card-1">
+          <div class="temple-viewer">
+            <svg class="temple-svg" viewBox="0 0 300 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="240" fill="#EAE8E2"/>
+              <rect x="30" y="20" width="240" height="190" stroke="#8E8C84" stroke-width="1" stroke-dasharray="2 2"/>
+              
+              <line x1="30" y1="210" x2="270" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="30" y1="150" x2="270" y2="150" stroke="#1C1C1C" stroke-width="2.5"/>
+              <line x1="30" y1="90" x2="270" y2="90" stroke="#1C1C1C" stroke-width="2.5"/>
+              <line x1="30" y1="30" x2="270" y2="30" stroke="#1C1C1C" stroke-width="2.5"/>
+
+              <line x1="40" y1="30" x2="40" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="150" y1="30" x2="150" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="260" y1="30" x2="260" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+
+              <rect x="135" y="30" width="30" height="180" fill="#F4F3EF" stroke="#8E8C84" stroke-dasharray="3 3"/>
+              <text x="140" y="105" fill="#8E8C84" font-family="monospace" font-size="7">OTS</text>
+
+              <g class="airflow-layer hidden">
+                <path d="M40 180 Q145 180 145 155" stroke="#10b981" stroke-width="2" stroke-dasharray="5 3" class="wind-path-1"/>
+                <path d="M145 145 Q145 120 250 120" stroke="#10b981" stroke-width="2" stroke-dasharray="5 3" class="wind-path-2"/>
+                <path d="M150 210 L150 30" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 3"/>
+              </g>
+
+              <g class="light-layer hidden">
+                <polygon points="40,90 90,150 40,150" fill="url(#yellow-spot)" opacity="0.3"/>
+                <polygon points="260,150 210,210 260,210" fill="url(#yellow-spot)" opacity="0.3"/>
+                <circle cx="90" cy="85" r="3" fill="#fbbf24"/>
+                <circle cx="210" cy="145" r="3" fill="#fbbf24"/>
+              </g>
+
+              <g class="structure-layer hidden">
+                <rect x="35" y="25" width="230" height="190" stroke="#00ffff" stroke-width="0.8"/>
+                <circle cx="40" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="150" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="260" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <text x="45" y="205" fill="#00ffff" font-family="monospace" font-size="6">COL C1 (M20)</text>
+                <text x="155" y="205" fill="#00ffff" font-family="monospace" font-size="6">COL C2 (M20)</text>
+              </g>
+            </svg>
+          </div>
+          <div class="temple-desc">
+            <h3>20' x 50' Modern Row House</h3>
+            <span class="tag">Plot Size: 1000 Sq.Ft | G+2 Floor Profile</span>
+            <p><strong>Structural Tip:</strong> Due to narrow 20ft frontage, a central Open-To-Sky (OTS) shaft serves double duty: driving stack-effect cross ventilation and providing natural light deep into G, 1st, and 2nd floor bedrooms.</p>
+          </div>
+        </div>
+
+        <!-- House 2: 40x40 Square Villa -->
+        <div class="temple-card glass-panel" id="house-card-2">
+          <div class="temple-viewer">
+            <svg class="temple-svg" viewBox="0 0 300 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="240" fill="#EAE8E2"/>
+              <line x1="30" y1="210" x2="270" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="30" y1="150" x2="270" y2="150" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="30" y1="90" x2="270" y2="90" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="30" y1="30" x2="270" y2="30" stroke="#1C1C1C" stroke-width="2"/>
+
+              <rect x="10" y="90" width="20" height="5" fill="#1C1C1C"/>
+              <rect x="10" y="150" width="20" height="5" fill="#1C1C1C"/>
+
+              <line x1="60" y1="30" x2="60" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="180" y1="30" x2="180" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="250" y1="30" x2="250" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+
+              <g class="airflow-layer hidden">
+                <path d="M10 135 Q120 120 270 120" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4" class="wind-path-1"/>
+                <path d="M10 75 Q120 60 270 60" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4" class="wind-path-2"/>
+              </g>
+
+              <g class="light-layer hidden">
+                <polygon points="180,90 150,150 210,150" fill="url(#yellow-spot)" opacity="0.3"/>
+                <polygon points="60,30 30,90 90,90" fill="url(#yellow-spot)" opacity="0.3"/>
+              </g>
+
+              <g class="structure-layer hidden">
+                <line x1="30" y1="30" x2="30" y2="210" stroke="#00ffff" stroke-dasharray="2 2"/>
+                <text x="10" y="25" fill="#00ffff" font-family="monospace" font-size="8">CANTILEVER TENSION D2</text>
+              </g>
+            </svg>
+          </div>
+          <div class="temple-desc">
+            <h3>40' x 40' Square Courtyard Villa</h3>
+            <span class="tag">Plot Size: 1600 Sq.Ft | G+2 Duplex Setup</span>
+            <p><strong>Structural Tip:</strong> Integrates a 6ft cantilever balcony facing Nairutya (South-West). Designed with custom back-anchored support beams into first floor column links to control shear deflection.</p>
+          </div>
+        </div>
+
+        <!-- House 3: 30x60 Luxury Bungalow -->
+        <div class="temple-card glass-panel" id="house-card-3">
+          <div class="temple-viewer">
+            <svg class="temple-svg" viewBox="0 0 300 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="240" fill="#EAE8E2"/>
+              <line x1="30" y1="210" x2="270" y2="210" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="30" y1="150" x2="270" y2="150" stroke="#1C1C1C" stroke-width="2.5"/>
+              <line x1="30" y1="90" x2="270" y2="90" stroke="#1C1C1C" stroke-width="2.5"/>
+              <line x1="30" y1="30" x2="270" y2="30" stroke="#1C1C1C" stroke-width="2.5"/>
+
+              <rect x="135" y="30" width="30" height="180" fill="none" stroke="#1C1C1C" stroke-dasharray="2 2"/>
+              <path d="M135 200 L165 180 M135 170 L165 150 M135 140 L165 120 M135 110 L165 90 M135 80 L165 60" stroke="#1C1C1C" stroke-width="1.5"/>
+
+              <line x1="50" y1="30" x2="50" y2="210" stroke="#1C1C1C" stroke-width="3.5"/>
+              <line x1="125" y1="30" x2="125" y2="210" stroke="#1C1C1C" stroke-width="3.5"/>
+              <line x1="175" y1="30" x2="175" y2="210" stroke="#1C1C1C" stroke-width="3.5"/>
+              <line x1="250" y1="30" x2="250" y2="210" stroke="#1C1C1C" stroke-width="3.5"/>
+
+              <g class="airflow-layer hidden">
+                <path d="M10 200 L290 200" stroke="#10b981" stroke-width="2" stroke-dasharray="5 3"/>
+                <path d="M10 80 L290 80" stroke="#10b981" stroke-width="2" stroke-dasharray="5 3"/>
+              </g>
+
+              <g class="light-layer hidden">
+                <polygon points="125,90 95,150 155,150" fill="url(#yellow-spot)" opacity="0.3"/>
+                <polygon points="250,30 220,90 280,90" fill="url(#yellow-spot)" opacity="0.3"/>
+              </g>
+
+              <g class="structure-layer hidden">
+                <circle cx="50" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="125" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="175" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="250" cy="210" r="5" stroke="#00ffff" stroke-width="2"/>
+                <text x="10" y="25" fill="#00ffff" font-family="monospace" font-size="8">GRID NODE FRAME D3</text>
+              </g>
+
+              <defs>
+                <linearGradient id="yellow-spot" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.8"/>
+                  <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="temple-desc">
+            <h3>30' x 60' Premium Duplex Villa</h3>
+            <span class="tag">Plot Size: 1800 Sq.Ft | G+2 Multi-Gen Layout</span>
+            <p><strong>Structural Tip:</strong> The center dog-legged staircase tower acts as a massive structural shear core. This provides lateral wind resistance, anchoring the floors together on Ratlam clay beds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Planners & Free Tools Section -->
+  <section id="estimator" class="estimator-section">
+    <div class="container">
+      <div class="section-header-minimal">
+        <span class="pre-title">05 / Dynamic Tools Suite</span>
+        <h2>Interactive Engineering Planners</h2>
+        <p>Free, local estimators using actual Ratlam raw material indicators. Convert sizes, calculate volumes, and evaluate Vastu plans.</p>
+      </div>
+
+      <!-- Planners Navigation tabs -->
+      <div class="planner-menu">
+        <button class="planner-btn active" data-planner="tool-cost">Construction Cost</button>
+        <button class="planner-btn" data-planner="tool-materials">Material Calculator</button>
+        <button class="planner-btn" data-planner="tool-converter">Regional Area Converter</button>
+        <button class="planner-btn" data-planner="tool-vastu">Vastu Compass Checker</button>
+      </div>
+
+      <div class="planner-container">
+        
+        <!-- Tool 1: Construction Cost Estimator -->
+        <div class="planner-box active" id="tool-cost">
+          <div class="grid-two-col">
+            <div>
+              <h3>Cost Estimator</h3>
+              <p>Calculate house or commercial shell/finishing costs based on area parameters and geotech parameters.</p>
+              <div class="minimal-specs">
+                <div class="spec-line"><span>Standard Base Finish</span><strong>₹ 1,550 / sq.ft</strong></div>
+                <div class="spec-line"><span>Premium Architectural Spec</span><strong>₹ 1,950 / sq.ft</strong></div>
+                <div class="spec-line"><span>Luxury Bungalow Spec</span><strong>₹ 2,300 / sq.ft</strong></div>
+              </div>
+            </div>
+            <div>
+              <form id="calc-form">
+                <div class="input-row">
+                  <div class="form-group">
+                    <label for="plot-area">Plot Area (sq. ft.)</label>
+                    <input type="number" id="plot-area" placeholder="e.g. 1500" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="floors">Floors</label>
+                    <select id="floors">
+                      <option value="1">Ground Floor Only</option>
+                      <option value="2">G + 1 Floor</option>
+                      <option value="3">G + 2 Floors</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="quality">Specification Tier</label>
+                  <select id="quality">
+                    <option value="standard">Standard Materials</option>
+                    <option value="premium" selected>Premium Architectural</option>
+                    <option value="luxury">Luxury Custom Spec</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="soil-type">Site Geotechnical Condition</label>
+                  <select id="soil-type">
+                    <option value="normal">Normal Soil Profile</option>
+                    <option value="black-cotton">Expansive Black Cotton Soil (Ratlam clay)</option>
+                    <option value="rocky">Rocky Hard strata</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Calculate Turnkey Cost</button>
+              </form>
+              <div id="estimator-result" class="estimator-result-box hidden">
+                <div class="est-total">
+                  <span>Projected Turnkey Estimate</span>
+                  <h3 id="res-total">₹ 0.00</h3>
+                </div>
+                <div class="est-breakdown">
+                  <div class="est-item"><span>Steel Core & RCC (30%)</span><span id="res-steel">₹ 0</span></div>
+                  <div class="est-item"><span>Masonry & Bricks (25%)</span><span id="res-bricks">₹ 0</span></div>
+                  <div class="est-item"><span>Interior Finish (25%)</span><span id="res-finishing">₹ 0</span></div>
+                  <div class="est-item"><span>Supervision & Labor (20%)</span><span id="res-labor">₹ 0</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 2: Material Volume Estimator -->
+        <div class="planner-box" id="tool-materials">
+          <div class="grid-two-col">
+            <div>
+              <h3>Material Volume Calculator</h3>
+              <p>Estimate cement bags, steel tonnage, sand, and aggregate volume needed based on building slab area.</p>
+              <p class="disclaimer">*Based on standard Indian Standard (IS) material density formulas for structural loads.</p>
+            </div>
+            <div>
+              <form id="material-form">
+                <div class="form-group">
+                  <label for="mat-area">Total Built-Up Area (sq. ft.)</label>
+                  <input type="number" id="mat-area" placeholder="e.g. 1500" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Estimate Materials</button>
+              </form>
+              <div id="material-result" class="estimator-result-box hidden">
+                <div class="est-breakdown">
+                  <div class="est-item"><span>Cement Needed</span><strong id="mat-cement">0 Bags</strong></div>
+                  <div class="est-item"><span>Steel Reinforcement</span><strong id="mat-steel">0.0 Tonnes</strong></div>
+                  <div class="est-item"><span>Sand Required</span><strong id="mat-sand">0 Brass (cft)</strong></div>
+                  <div class="est-item"><span>Aggregates (Gitti)</span><strong id="mat-aggregate">0 Brass (cft)</strong></div>
+                  <div class="est-item"><span>Bricks (9-inch wall)</span><strong id="mat-bricks">0 Pcs</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 3: Regional Area Converter -->
+        <div class="planner-box" id="tool-converter">
+          <div class="grid-two-col">
+            <div>
+              <h3>Regional Land Unit Converter</h3>
+              <p>Convert traditional Madhya Pradesh land record measurements (Bigha, Biswa, Gaj, Kattha) into standard Square Feet or Square Meters instantly.</p>
+            </div>
+            <div>
+              <div class="form-group">
+                <label for="conv-value">Enter Value</label>
+                <input type="number" id="conv-value" placeholder="e.g. 1" required>
+              </div>
+              <div class="form-group">
+                <label for="conv-unit">Select Unit to Convert From</label>
+                <select id="conv-unit">
+                  <option value="bigha">Bigha (Standard MP: 27,000 sq.ft)</option>
+                  <option value="biswa">Biswa (1/20 Bigha: 1,350 sq.ft)</option>
+                  <option value="gaj">Gaj (Square Yard: 9 sq.ft)</option>
+                  <option value="sqmtr">Square Meter (10.76 sq.ft)</option>
+                </select>
+              </div>
+              <div class="estimator-result-box" style="margin-top:20px;">
+                <div class="est-breakdown">
+                  <div class="est-item"><span>Converted to Sq. Feet</span><strong id="conv-sqft">0 sq.ft</strong></div>
+                  <div class="est-item"><span>Converted to Sq. Meters</span><strong id="conv-sqmtr">0 sq.m</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 4: Vastu Compass Checker -->
+        <div class="planner-box" id="tool-vastu">
+          <div class="grid-two-col">
+            <div>
+              <h3>Interactive Vastu Compass</h3>
+              <p>Select any residential room and mapping direction to analyze Vastu compliance and structural recommendations.</p>
+              
+              <!-- Live Rotating Vastu Compass Graphic -->
+              <div class="compass-wrapper">
+                <div class="compass-ring" id="vastu-compass-ring">
+                  <div class="compass-label north">N</div>
+                  <div class="compass-label east">E</div>
+                  <div class="compass-label south">S</div>
+                  <div class="compass-label west">W</div>
+                  <div class="compass-dial-needle">▲</div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="form-group">
+                <label for="vastu-room">Select Space / Room</label>
+                <select id="vastu-room">
+                  <option value="kitchen">Kitchen (Agni Dev)</option>
+                  <option value="bedroom">Master Bedroom (Pitri Dev)</option>
+                  <option value="pooja">Pooja Room (Ishanya)</option>
+                  <option value="toilet">Toilet / Drainage</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="vastu-dir">Target Direction Location</label>
+                <select id="vastu-dir">
+                  <option value="NE">North-East (Ishanya)</option>
+                  <option value="SE">South-East (Agni)</option>
+                  <option value="SW">South-West (Nairutya)</option>
+                  <option value="NW">North-West (Vayu)</option>
+                  <option value="N">North (Kuber)</option>
+                </select>
+              </div>
+              <div class="estimator-result-box" style="margin-top:20px;">
+                <div class="est-total" id="vastu-status-box" style="padding:15px; margin-bottom: 12px;">
+                  <span id="vastu-verdict">Select inputs to verify</span>
+                </div>
+                <p id="vastu-remedy" style="font-size:0.85rem; color:var(--text-muted);"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase / Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="section-header-minimal">
+        <span class="pre-title">06 / Showcase</span>
+        <h2>Selected Structures</h2>
+        
+        <div class="minimal-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="civil">Civil</button>
+        </div>
+      </div>
+      
+      <div class="showcase-grid">
+        <!-- Project Card 1 -->
+        <div class="showcase-card" data-category="residential">
+          <div class="image-wrapper">
+            <svg class="structural-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="300" fill="#EAE8E2"/>
+              <line x1="80" y1="50" x2="80" y2="250" stroke="#8E8C84" stroke-width="2"/>
+              <line x1="200" y1="50" x2="200" y2="250" stroke="#8E8C84" stroke-width="2"/>
+              <line x1="320" y1="50" x2="320" y2="250" stroke="#8E8C84" stroke-width="2"/>
+              <line x1="80" y1="80" x2="320" y2="80" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="80" y1="160" x2="320" y2="160" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="80" y1="240" x2="320" y2="240" stroke="#1C1C1C" stroke-width="3"/>
+              <line x1="80" y1="80" x2="200" y2="160" stroke="#B1AFAB" stroke-dasharray="3 3"/>
+              <line x1="200" y1="160" x2="320" y2="80" stroke="#B1AFAB" stroke-dasharray="3 3"/>
+              <text x="30" y="35" fill="#1C1C1C" font-family="Outfit" font-size="12" font-weight="600">01 / SHANTI KUNJ RESIDENCY</text>
+            </svg>
+            <div class="blueprint-overlay">
+              <div class="overlay-details">
+                <p>Location: Kasturba Nagar, Ratlam</p>
+                <p>Type: Turnkey Villa G+1</p>
+                <p>Soil: Expansive Clayey Soil</p>
+                <p>Foundation: Under-reamed Pile Foundation</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-desc">
+            <h3>Shanti Kunj Residence</h3>
+            <span>Private Residence</span>
+          </div>
+        </div>
+        
+        <!-- Project Card 2 -->
+        <div class="showcase-card" data-category="commercial">
+          <div class="image-wrapper">
+            <svg class="structural-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="300" fill="#EAE8E2"/>
+              <rect x="100" y="40" width="200" height="210" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="100" y1="110" x2="300" y2="110" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="100" y1="180" x2="300" y2="180" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="150" y1="40" x2="150" y2="250" stroke="#8E8C84" stroke-dasharray="4 4"/>
+              <line x1="250" y1="40" x2="250" y2="250" stroke="#8E8C84" stroke-dasharray="4 4"/>
+              <text x="30" y="35" fill="#1C1C1C" font-family="Outfit" font-size="12" font-weight="600">02 / MONI PLAZA</text>
+            </svg>
+            <div class="blueprint-overlay">
+              <div class="overlay-details">
+                <p>Location: Station Road, Ratlam</p>
+                <p>Type: Commercial Complex G+3</p>
+                <p>Slab Type: Post-tensioned Slab</p>
+                <p>Structural Span: 8.5m columns spacing</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-desc">
+            <h3>Moni Plaza</h3>
+            <span>Commercial Space</span>
+          </div>
+        </div>
+        
+        <!-- Project Card 3 -->
+        <div class="showcase-card" data-category="civil">
+          <div class="image-wrapper">
+            <svg class="structural-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="300" fill="#EAE8E2"/>
+              <path d="M50 200 Q200 80 350 200" stroke="#1C1C1C" stroke-width="3" fill="none"/>
+              <line x1="50" y1="200" x2="350" y2="200" stroke="#1C1C1C" stroke-width="2"/>
+              <line x1="100" y1="155" x2="100" y2="200" stroke="#8E8C84" stroke-width="1.5"/>
+              <line x1="150" y1="130" x2="150" y2="200" stroke="#8E8C84" stroke-width="1.5"/>
+              <line x1="200" y1="120" x2="200" y2="200" stroke="#8E8C84" stroke-width="1.5"/>
+              <line x1="250" y1="130" x2="250" y2="200" stroke="#8E8C84" stroke-width="1.5"/>
+              <line x1="300" y1="155" x2="300" y2="200" stroke="#8E8C84" stroke-width="1.5"/>
+              <text x="30" y="35" fill="#1C1C1C" font-family="Outfit" font-size="12" font-weight="600">03 / CANAL SIPHON BRIDGE</text>
+            </svg>
+            <div class="blueprint-overlay">
+              <div class="overlay-details">
+                <p>Location: Sailana Road, Ratlam</p>
+                <p>Type: Reinforced Deck Slab Bridge</p>
+                <p>Load Limit: IRC Class-70R compliant</p>
+                <p>Concrete: Grade M30 self-compacting</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-desc">
+            <h3>Narmada Canal Bridge</h3>
+            <span>Civil Infrastructure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="grid-two-col">
+        <div>
+          <span class="pre-title">07 / Collab</span>
+          <h2>Initiate Construction</h2>
+          <p>Let's plan, engineer, and build. Stop by our studio or fill out our project brief.</p>
+          
+          <div class="minimal-contacts">
+            <div class="contact-line">
+              <span>Phone</span>
+              <strong><a href="tel:+919577777917" style="text-decoration: underline;">+91 95777 77917</a></strong>
+            </div>
+            <div class="contact-line">
+              <span>Studio Address</span>
+              <strong>102, Moni Plaza, Station Road, Ratlam, MP</strong>
+            </div>
+            <div class="contact-line">
+              <span>Licensing Credentials</span>
+              <strong>PWD Class-A registered contractor #18/RTM/2018</strong>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-box">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="client-name">Name</label>
+              <input type="text" id="client-name" required placeholder="e.g. Anand Patidar">
+            </div>
+            <div class="form-group">
+              <label for="client-phone">Phone</label>
+              <input type="tel" id="client-phone" required placeholder="e.g. 94250XXXXX">
+            </div>
+            <div class="form-group">
+              <label for="client-service">Project Type</label>
+              <select id="client-service">
+                <option value="turnkey-home">Turnkey Custom House Construction</option>
+                <option value="structural-design">Structural Engineering Drawing</option>
+                <option value="commercial-build">Commercial Contracting</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="client-message">Brief Description & Site Location</label>
+              <textarea id="client-message" rows="3" placeholder="Plot area and details..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Brief</button>
+          </form>
+          <div id="contact-success" class="contact-success hidden">
+            <span>Brief sent successfully. Er. Moni will review the blueprints shortly.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer with Admin Login Trigger -->
+  <footer>
+    <div class="container">
+      <div class="footer-wrap">
+        <p>&copy; 2026 Moni Studio. Architectural engineering and PWD licensed construction.</p>
+        <div class="footer-links">
+          <a href="#about">Philosophy</a>
+          <a href="#estimator">Estimator</a>
+          <a href="#projects">Showcase</a>
+          <a href="#" id="admin-login-trigger">Studio Portal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Admin Login Modal -->
+  <div id="login-modal" class="modal-overlay hidden">
+    <div class="modal-box glass-panel">
+      <div class="modal-header">
+        <h3>Studio Gateway Login</h3>
+        <button id="close-login-btn" class="close-btn">&times;</button>
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" required placeholder="moni">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Authenticate</button>
+        <p id="login-error" style="color:#ef4444; font-size:0.8rem; margin-top:10px; display:none;">Invalid credentials</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Overlay (Full Screen) -->
+  <div id="admin-dashboard" class="dashboard-overlay hidden">
+    <div class="dashboard-container">
+      <header class="dash-header">
+        <div class="logo">
+          <span class="logo-symbol">▲</span>
+          <h3>MONI <span class="thin">DASHBOARD</span></h3>
+        </div>
+        <div>
+          <span class="badge">Class-A PWD Controller</span>
+          <button id="logout-btn" class="btn btn-secondary" style="padding: 6px 14px; font-size: 0.8rem;">Logout</button>
+        </div>
+      </header>
+
+      <div class="dash-grid">
+        <!-- Panel 1: Lead Inbox -->
+        <div class="dash-panel glass-panel">
+          <div class="panel-header">
+            <h4>Inbound Lead Pipeline (Ratlam)</h4>
+            <span class="panel-count">3 New</span>
+          </div>
+          <div class="panel-body">
+            <div class="lead-item">
+              <div class="lead-meta">
+                <strong>Anand Patidar</strong>
+                <span>Dilip Nagar</span>
+              </div>
+              <p>Wants G+2 turnkey 30x60 construction. Est. budget: ₹38L.</p>
+              <div class="lead-actions">
+                <a href="tel:+919577777917" class="btn-micro">Call Client</a>
+                <button class="btn-micro-secondary">Archive</button>
+              </div>
+            </div>
+            <div class="lead-item">
+              <div class="lead-meta">
+                <strong>Kailash Chandel</strong>
+                <span>Jaora Bypass</span>
+              </div>
+              <p>Requests soil test report verification. Expansive clay bed concerns.</p>
+              <div class="lead-actions">
+                <a href="tel:+919577777917" class="btn-micro">Call Client</a>
+                <button class="btn-micro-secondary">Archive</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Active Sites Tracker -->
+        <div class="dash-panel glass-panel">
+          <div class="panel-header">
+            <h4>Live Site Progress Tracker</h4>
+          </div>
+          <div class="panel-body">
+            <div class="project-track-row">
+              <div class="track-info">
+                <span>Shanti Kunj Residence (G+1)</span>
+                <strong>65%</strong>
+              </div>
+              <div class="track-bar">
+                <div class="track-fill" style="width: 65%;"></div>
+              </div>
+            </div>
+            <div class="project-track-row">
+              <div class="track-info">
+                <span>Moni Plaza (Commercial Span)</span>
+                <strong>40%</strong>
+              </div>
+              <div class="track-bar">
+                <div class="track-fill" style="width: 40%;"></div>
+              </div>
+            </div>
+            <div class="project-track-row">
+              <div class="track-info">
+                <span>PWD Canal Bridge Siphon</span>
+                <strong>90%</strong>
+              </div>
+              <div class="track-bar">
+                <div class="track-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: PWD Tender & Approval Vault -->
+        <div class="dash-panel glass-panel">
+          <div class="panel-header">
+            <h4>PWD Bids & Municipal Approvals</h4>
+          </div>
+          <div class="panel-body">
+            <div class="tender-item">
+              <div class="tender-details">
+                <strong>Bridge over Narmada Link Bypass</strong>
+                <span>Tender Value: ₹2.4 Crores</span>
+              </div>
+              <span class="tender-status active">BID SUBMITTED</span>
+            </div>
+            <div class="tender-item">
+              <div class="tender-details">
+                <strong>Municipal Map Clearance #18/2026</strong>
+                <span>Station Road Complex</span>
+              </div>
+              <span class="tender-status approved">APPROVED</span>
+            </div>
+            <button class="btn btn-outline btn-block" style="margin-top:20px; font-size:0.8rem; padding: 10px;">Upload Tender Document (PDF)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Contact Actions -->
+  <div class="floating-contact-actions">
+    <!-- Call Widget -->
+    <a href="tel:+919577777917" class="floating-btn phone-float" aria-label="Call Moni">
+      <div class="btn-icon-wrapper">
+        <svg class="btn-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" rx="50" fill="none"/>
+          <path d="M30 40 L38 32 L48 42 L42 48 C48 54 54 60 60 54 L66 60 L58 68 L50 60 C40 50 35 45 30 40 Z" stroke="var(--text-charcoal)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="30" cy="40" r="2" fill="var(--text-charcoal)"/>
+          <circle cx="58" cy="68" r="2" fill="var(--text-charcoal)"/>
+          <line x1="33" y1="43" x2="55" y2="65" stroke="var(--accent-bronze)" stroke-dasharray="3 2" stroke-width="2"/>
+        </svg>
+      </div>
+      <span class="btn-text">Call Moni</span>
+    </a>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/919577777917" target="_blank" class="floating-btn whatsapp-float" aria-label="Chat on WhatsApp">
+      <div class="btn-icon-wrapper">
+        <svg class="btn-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 20 C33.4 20 20 33.4 20 50 C20 56.4 22 62.4 25.5 67.3 L21 79 L33.2 75.4 C37.8 78.3 43.3 80 49 80 H50 C66.6 80 80 66.6 80 50 C80 33.4 66.6 20 50 20 Z" stroke="var(--text-charcoal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M42 42 C42 42 46.5 46.5 49 49 C51.5 51.5 54 53 55.5 55.5 C57 58 59.5 59.5 59.5 59.5" stroke="var(--text-charcoal)" stroke-width="5" stroke-linecap="round"/>
+          <path class="compass-leg-1" d="M50 15 L32 60" stroke="var(--accent-bronze)" stroke-width="3.5" stroke-linecap="round"/>
+          <path class="compass-leg-2" d="M50 15 L62 70" stroke="var(--accent-bronze)" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="50" cy="15" r="5" fill="var(--text-charcoal)"/>
+        </svg>
+      </div>
+      <span class="btn-text">WhatsApp Moni</span>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
