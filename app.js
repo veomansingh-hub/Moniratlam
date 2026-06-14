@@ -306,16 +306,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // --- Navbar Scroll State ---
+  // --- Navbar & Astro Bar Scroll State ---
   const navbar = document.querySelector('.navbar');
+  const astroBar = document.querySelector('.astro-status-bar');
+  let lastScrollY = window.scrollY;
+
   window.addEventListener('scroll', () => {
-    if (navbar) {
-      if (window.scrollY > 50) {
+    const currentScrollY = window.scrollY;
+    
+    if (navbar && astroBar) {
+      if (currentScrollY > 40) {
+        // Scrolling down: hide astro status bar & slide navbar up to top: 0
+        astroBar.classList.add('hidden-scroll');
+        navbar.classList.add('scrolled-up');
         navbar.classList.add('scrolled');
       } else {
+        // At the very top: restore layout
+        astroBar.classList.remove('hidden-scroll');
+        navbar.classList.remove('scrolled-up');
         navbar.classList.remove('scrolled');
       }
     }
+    lastScrollY = currentScrollY;
   });
 
   // ==========================================
